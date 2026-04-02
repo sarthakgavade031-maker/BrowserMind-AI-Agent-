@@ -1,0 +1,16 @@
+name: browser-ai-agent
+
+entrypoint: inference.py
+
+description: AI agent that performs browser tasks like search, typing and submission.
+
+tasks:
+  - name: search_task
+    description: Open and search AI
+
+grader:
+  type: basic
+
+resources:
+  cpu: 2
+  memory: 2Gi
